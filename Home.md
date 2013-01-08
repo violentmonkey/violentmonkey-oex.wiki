@@ -2,7 +2,7 @@ Violentmonkey
 =============
 Welcome to the Violentmonkey wiki!
 
-Author: Gerald &lt;<gera2ld@163.com>&gt;
+[FAQ](wiki/FAQ)
 
 Introduction
 -------------
@@ -19,4 +19,8 @@ Features
 1. Local *.user.js* files can be installed by dragging into Opera.
 1. Support export to a zip file.
 
-[FAQ](FAQ.md)
+About
+-------------
+Preview release (2012-1-2): <https://skydrive.live.com/redir?resid=9F63DC97688A095E!619>
+
+Author: Gerald &lt;<gera2ld@163.com>&gt;
