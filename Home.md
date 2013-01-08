@@ -1,8 +1,6 @@
 Violentmonkey
 =============
-Welcome to the Violentmonkey wiki!
-
-[FAQ](wiki/FAQ)
+Welcome to the Violentmonkey wiki! [FAQ](wiki/FAQ)
 
 Introduction
 -------------
