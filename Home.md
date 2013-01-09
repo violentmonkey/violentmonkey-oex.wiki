@@ -19,6 +19,5 @@ Features
 
 About
 -------------
-Preview release (2012-1-2): <https://skydrive.live.com/redir?resid=9F63DC97688A095E!619>
-
+Preview release (2012-1-2): <https://skydrive.live.com/redir?resid=9F63DC97688A095E!619>  
 Author: Gerald &lt;<gera2ld@163.com>&gt;
