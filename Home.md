@@ -1,6 +1,7 @@
 Violentmonkey
 =============
-Welcome to the Violentmonkey wiki! [FAQ](wiki/FAQ)
+Welcome to the Violentmonkey wiki! [FAQ](wiki/FAQ)  
+中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
 
 Introduction
 -------------
