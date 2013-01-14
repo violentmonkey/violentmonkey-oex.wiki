@@ -1,7 +1,9 @@
 Violentmonkey
 =============
-Welcome to the Violentmonkey wiki! [FAQ](wiki/FAQ)  
-中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
+Welcome to the wiki of Violentmonkey!
+* [FAQ](wiki/FAQ)  
+* [Changelog](wiki/changelog)
+* 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
 
 Introduction
 -------------
@@ -20,5 +22,5 @@ Features
 
 About
 -------------
-Preview release (2012-1-2): <https://skydrive.live.com/redir?resid=9F63DC97688A095E!619>  
+Preview release: <https://skydrive.live.com/redir?resid=9F63DC97688A095E!619>  
 Author: Gerald &lt;<gera2ld@163.com>&gt;

@@ -1,0 +1,50 @@
+Changelog
+=================
+v1.0
+-----
+Allowed installing scripts from <http://userscripts.org>.  
+Allowed updating scripts from <http://userscripts.org> according to meta data.
+
+v1.0-f
+-----
+Wrapper supported.  
+Allowed searching for scripts.  
+@match and @require supported.
+
+v1.1
+-----
+Partial GM_ functions supported.  
+Allowed installing .user.js files.
+
+v1.1.2
+-----
+GM_xmlhttpRequest supported.  
+
+v1.2-fancy
+-----
+Allowed export to a zip file.  
+Data storage improved.  
+Wrapper improved, more compatible.  
+API support improved.  
+Allowed custom search engine.  
+Fancy message box added.
+
+v1.2.1-u
+-----
+Improved handlers of .user.js links.  
+Homepage supported.
+
+v1.2.2-compatible
+-----
+Compatible with Opera 11.64.
+
+v1.2.4
+-----
+@icon supported.  
+Pop-up improved.  
+New Logo.  
+Custom meta data supported.
+
+v1.2.5
+-----
+Bug fixed: not saving while upgrading data.
