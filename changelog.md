@@ -48,3 +48,11 @@ Custom meta data supported.
 v1.2.5
 -----
 Bug fixed: not saving while upgrading data.
+
+v1.2.6-a
+-----
+New data format.
+
+v1.2.63
+-----
+Bug of export fixed.
