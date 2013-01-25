@@ -19,6 +19,7 @@ Features
 1. GM functions are supported.
 1. Local *.user.js* files can be installed by dragging into Opera.
 1. Support export to a zip file.
+1. Syntax highlight for source code.
 
 About
 -------------

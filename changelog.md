@@ -56,3 +56,8 @@ New data format.
 v1.2.63
 -----
 Bug of export fixed.
+
+v1.2.7-a
+-----
+Syntax highlight for source code.
+Improved wrapper.
