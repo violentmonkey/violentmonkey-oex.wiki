@@ -61,3 +61,12 @@ v1.2.7-a
 -----
 Syntax highlight for source code.
 Improved wrapper.
+
+v1.2.8
+-----
+Switch for highlight code editor added.
+
+v1.2.81
+-----
+French translation added. Thank to 10ours from bbs.maxthon.com.
+Improved matching methods.
