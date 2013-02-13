@@ -3,6 +3,7 @@ Violentmonkey
 Welcome to the wiki of Violentmonkey!
 * [FAQ](wiki/FAQ)  
 * [Changelog](wiki/changelog)
+* [Multilingual](wiki/i18n)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
 
 Introduction
