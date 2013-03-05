@@ -70,3 +70,18 @@ v1.2.81
 -----
 French translation added. Thank to 10ours from bbs.maxthon.com. 
 Improved matching methods.
+
+v1.2.82
+-----
+Custom @run-at supported.
+
+v1.2.83
+-----
+Translation of Czech added. Thanks to ahoj1234.
+Improved loading logic.
+Compatible with some nonstandard script syntax.
+
+v1.2.84
+-----
+Show scripts running in iframes in popup menu.
+Fixed a bug of @run-at support.
