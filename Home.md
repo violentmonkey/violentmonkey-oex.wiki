@@ -24,7 +24,7 @@ Features
 
 Downloads
 -------------
-[Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.
+[Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
 [Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
 
 About
