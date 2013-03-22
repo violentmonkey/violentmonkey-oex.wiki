@@ -22,7 +22,11 @@ Features
 1. Support export to a zip file.
 1. Syntax highlight for source code.
 
+Downloads
+-------------
+[Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.
+[Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
+
 About
 -------------
-Preview release: <https://skydrive.live.com/redir?resid=9F63DC97688A095E!619>  
 Author: Gerald &lt;<gera2ld@163.com>&gt;
