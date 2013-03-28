@@ -1,6 +1,6 @@
 Violentmonkey
 =============
-Welcome to the wiki of Violentmonkey!
+Welcome to the wiki page of Violentmonkey!
 * [FAQ](wiki/FAQ)  
 * [Changelog](wiki/changelog)
 * [Multilingual](wiki/i18n)
@@ -33,8 +33,8 @@ Downloads
 
 About
 -------------
-**Author**: Gerald &lt;<gera2ld@163.com>&gt;  
-**Translators**:
- * zh\_CN: Gerald &lt;<gera2ld@163.com>&gt;
+* **Author**: Gerald &lt;<gera2ld@163.com>&gt;  
+* **Translators**:
+ * zh: Gerald &lt;<gera2ld@163.com>&gt;
  * fr: 10ours
  * cs: ahoj1234
