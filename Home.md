@@ -6,6 +6,10 @@ Welcome to the wiki of Violentmonkey!
 * [Multilingual](wiki/i18n)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
 
+Donate
+-------------
+Alipay: <https://me.alipay.com/gera2ld>
+
 Introduction
 -------------
 Greasemonkey is a very popular addon on Firefox and has lot of amazing scripts running through it. Opera has supported GM scripts for several versions but there are still some limits. Violentmonkey is designed for using Greasemonkey scripts on Opera.
@@ -29,4 +33,8 @@ Downloads
 
 About
 -------------
-Author: Gerald &lt;<gera2ld@163.com>&gt;
+**Author**: Gerald &lt;<gera2ld@163.com>&gt;  
+**Translators**:
+ * zh\_CN: Gerald &lt;<gera2ld@163.com>&gt;
+ * fr: 10ours
+ * cs: ahoj1234
