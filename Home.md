@@ -19,7 +19,7 @@ Features
 1. Install scripts from <http://userscripts.org>.
 1. Update automatically according to the meta data.
 1. Wrappers are imported so that variables will be separated in different scripts.
-1. Matching rules can be URLs with wildcards or regular-expressions both start and end with a forward-slash (/), check Greasemonkey documents for more information.
+1. Matching rules can be URLs with wildcards or regular-expressions both start and end with a forward-slash (/), check [Greasemonkey documents](http://wiki.greasespot.net/Include_and_exclude_rules) for more information.
 1. Run scripts in order as shown in the list.
 1. GM functions are supported.
 1. Local *.user.js* files can be installed by dragging into Opera.
@@ -28,8 +28,9 @@ Features
 
 Downloads
 -------------
-[Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
-[Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
+Since Opera has a lot of new features in version 12, some features can not be accomplished in earlier version. So the latest version will only support Opera 12+, and if you are using older versions, you can find the proper download below.  
+* [Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
+* [Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
 
 About
 -------------
