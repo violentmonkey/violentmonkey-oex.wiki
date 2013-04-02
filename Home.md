@@ -18,12 +18,10 @@ Features
 -------------
 1. Install scripts from <http://userscripts.org>.
 1. Update automatically according to the meta data.
-1. Wrappers are imported so that variables will be separated in different scripts.
-1. Matching rules can be URLs with wildcards or regular-expressions both start and end with a forward-slash (/), check [Greasemonkey documents](http://wiki.greasespot.net/Include_and_exclude_rules) for more information.
 1. Run scripts in order as shown in the list.
 1. GM functions are supported.
 1. Local *.user.js* files can be installed by dragging into Opera.
-1. Support export to a zip file.
+1. Support import from and export to a zip file.
 1. Syntax highlight for source code.
 
 Downloads
