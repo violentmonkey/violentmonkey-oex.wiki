@@ -33,7 +33,8 @@ Since Opera has a lot of new features in version 12, some features can not be ac
 About
 -------------
 * **Author**: Gerald &lt;<gera2ld@163.com>&gt;  
-* **Translators**:
+* **Translators**: (sort by submitted)
  * zh: Gerald &lt;<gera2ld@163.com>&gt;
  * fr: 10ours
  * cs: ahoj1234
+ * pl: MISI90 &lt;<cydziol@gmail.com>&gt;
