@@ -13,12 +13,12 @@ Allowed searching for scripts.
 
 v1.1
 -----
-Partial GM_ functions supported.  
+Partial GM\_ functions supported.  
 Allowed installing .user.js files.
 
 v1.1.2
 -----
-GM_xmlhttpRequest supported.  
+GM\_xmlhttpRequest supported.  
 
 v1.2-fancy
 -----
@@ -86,7 +86,28 @@ v1.2.84
 Show scripts running in iframes in popup menu.  
 Fixed a bug of @run-at support.
 
-v1.2.9
+v1.2.9-f
 -----
 Added support for zip import.  
 Improved export to zip (with more details).
+
+v1.2.92
+-----
+Improved wrapper.  
+Added an option for compression during export.  
+Added automatical script check for updates.
+
+v1.2.93
+-----
+Added Polish support. Thanks to MISI90.
+
+v1.3.0
+-----
+Improved ui.  
+Added support for script data export.  
+Added warning page for obsolete opera.
+
+v1.3.1
+-----
+Improved autocheck logic.  
+Added support for custom @updateURL and @downloadURL.
