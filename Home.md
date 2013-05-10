@@ -37,3 +37,4 @@ About
  * fr: 10ours
  * cs: ahoj1234
  * pl: MISI90 &lt;<cydziol@gmail.com>&gt;
+ * ru: Wald
