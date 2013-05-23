@@ -31,10 +31,10 @@ Since Opera has a lot of new features in version 12, some features can not be ac
 
 About
 -------------
-* **Author**: Gerald &lt;<gera2ld@163.com>&gt;  
+* **Author**: Gerald \<<gera2ld@163.com>\>
 * **Translators**: (sort by submitted)
- * zh: Gerald &lt;<gera2ld@163.com>&gt;
+ * zh: Gerald \<<gera2ld@163.com>\>
  * fr: 10ours
  * cs: ahoj1234
- * pl: MISI90 &lt;<cydziol@gmail.com>&gt;
+ * pl: MISI90 \<<cydziol@gmail.com>\>
  * ru: Wald
