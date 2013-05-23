@@ -12,8 +12,7 @@ Alipay: <https://me.alipay.com/gera2ld>
 
 Introduction
 ---
-![Violentmonkey](wiki/icon64.png)
-Greasemonkey is a very popular addon on Firefox and has lot of amazing scripts running through it. Opera has supported GM scripts for several versions but there are still some limits. Violentmonkey is designed for using Greasemonkey scripts on Opera.
+Greasemonkey is a very popular addon on Firefox and has lot of amazing scripts running through it. Opera has supported GM scripts for several versions but there are still some limits. ![Violentmonkey](wiki/icon64.png) Violentmonkey is designed for using Greasemonkey scripts on Opera.
 
 Features
 ---
