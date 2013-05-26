@@ -4,11 +4,8 @@ Welcome to the wiki page of Violentmonkey!
 * [FAQ](wiki/FAQ)  
 * [Changelog](wiki/changelog)
 * [Multilingual](wiki/i18n)
+* [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
-
-Donate
----
-Alipay: <https://me.alipay.com/gera2ld>
 
 Introduction
 ---
@@ -28,13 +25,3 @@ Downloads
 Since Opera has a lot of new features in version 12, some features can not be accomplished in earlier version. So the latest version will only support Opera 12+, and if you are using older versions, you can find the proper download below.  
 * [Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
 * [Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
-
-About
----
-* **Author**: Gerald \<<gera2ld@163.com>\>
-* **Translators**: (sorted by submit time)
- * zh: Gerald
- * fr: 10ours
- * cs: ahoj1234
- * pl: MISI90
- * ru: Wald
