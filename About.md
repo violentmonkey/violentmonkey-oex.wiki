@@ -14,4 +14,4 @@ _sorted by submit time_
 * fr: 10ours
 * cs: ahoj1234
 * pl: MISI90 \<cydziol@gmail.com\>
-* ru: Wald
+* ru: softovikk
