@@ -1,7 +1,3 @@
-Donate
----
-Alipay: <https://me.alipay.com/gera2ld>
-
 Author
 ---
 * Gerald \<gera2ld@163.com\>
