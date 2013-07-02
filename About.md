@@ -2,6 +2,10 @@ Author
 ---
 * Gerald \<gera2ld@163.com\>
 
+Donate
+---
+* [![捐助](https://img.alipay.com/sys/personalprod/style/mc/btn-index.png)](http://me.alipay.com/gera2ld)
+
 Translators
 ---
 _sorted by submit time_
