@@ -1,9 +1,6 @@
-Violentmonkey
-===
 Welcome to the wiki page of Violentmonkey!
 * [FAQ](wiki/FAQ)  
 * [Changelog](wiki/changelog)
-* [Multilingual](http://github.com/gera2ld/Violentmonkey/wiki/i18n)
 * [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
 
@@ -20,8 +17,13 @@ Features
 1. Local `.user.js` files can be installed by dragging into Opera.
 1. Support import from and export to a zip file.
 
+Multiple language
+---
+If you'd like to help with a new translation, please download `_locales/en/messages.json` and translate it into your own language. Then you may either send the new translation to me or make a pull request. Thanks in advance.
+
 Downloads
 ---
 Since Opera has a lot of new features in version 12, some features can not be accomplished in earlier version. So the latest version will only support Opera 12+, and if you are using older versions, you can find the proper download below.  
-* [Violentmonkey for Opera 12+ (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
+* [Official Release](https://addons.opera.com/extensions/details/violent-monkey/)
+* [Violentmonkey for Opera 12 (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
 * [Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.

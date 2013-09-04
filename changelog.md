@@ -111,3 +111,8 @@ v1.3.1
 -----
 * Improved autocheck logic.
 * Added support for custom `@updateURL` and `@downloadURL`.
+
+v1.4
+-----
+* Updated i18n formats.
+* Added relative path support for `GM_xmlhttpRequest`.
