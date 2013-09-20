@@ -6,7 +6,7 @@ Welcome to the wiki page of Violentmonkey for Opera \(Presto\)!
 
 Introduction
 ---
-Greasemonkey is a very popular addon on Firefox and has lot of amazing scripts running through it. Opera has supported GM scripts for several versions but there are still some limits. ![Violentmonkey](wiki/icon64.png) Violentmonkey is designed for using Greasemonkey scripts on Opera.  
+Greasemonkey is a very popular addon on Firefox and has lot of amazing scripts running through it. Opera has supported GM scripts for several versions but there are still some limits. ![Violentmonkey](https://github.com/gera2ld/Violentmonkey/wiki/icon64.png) Violentmonkey is designed for using Greasemonkey scripts on Opera.  
 Violentmonkey for Chromium-based Opera: <https://github.com/gera2ld/Violentmonkey>
 
 Features
