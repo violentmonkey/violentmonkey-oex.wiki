@@ -26,5 +26,5 @@ Downloads
 ---
 Since Opera has a lot of new features in version 12, some features can not be accomplished in earlier version. So the latest version will only support Opera 12+, and if you are using older versions, you can find the proper download below.  
 * [Official Release](https://addons.opera.com/extensions/details/violent-monkey/)
-* [Violentmonkey for Opera 12 (recommended)](wiki/violentmonkey.oex): This is the latest version of Violentmonkey.  
-* [Violentmonkey for Opera 11.64](wiki/violentmonkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
+* [Violentmonkey for Opera 12 (recommended)](wiki/violent-monkey.oex): This is the latest version of Violentmonkey.  
+* [Violentmonkey for Opera 11.64](wiki/violent-monkey_opera_1164.oex): This is the final version for Opera 11.64, to which no new features will be added any more.
