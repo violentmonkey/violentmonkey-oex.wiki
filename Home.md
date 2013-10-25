@@ -1,7 +1,7 @@
 Welcome to the wiki page of Violentmonkey for Opera \(Presto\)!
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
-* [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
+* [About](wiki/About)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620121115114240912/)。
 
 Introduction
