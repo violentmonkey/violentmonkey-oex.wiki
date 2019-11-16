@@ -23,5 +23,4 @@ More
 ---
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
-* [Donate](https://gerald.top/~donate?from=vm-oex)
-* 中文用户[点此](https://gerald.top/code/vm-oex)
+* [Donate](https://violentmonkey.github.io/donate/)
